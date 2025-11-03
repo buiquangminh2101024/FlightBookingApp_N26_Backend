@@ -1,0 +1,25 @@
+spring.application.name=FlightBookingApp_N26_Backend
+
+spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
+spring.datasource.url=jdbc:mariadb://localhost:3306/flightBookingApp?createDatabaseIfNotExist=true
+spring.datasource.username=
+spring.datasource.password=
+
+spring.jpa.show-sql=true
+spring.jpa.hibernate.ddl-auto=create
+
+server.servlet.context-path=/flightBookingApp/api
+
+# Lấy từ https://generate-random.org/api-keys
+jwt.signer_key=VEFIL9o1jpN9xTdR4stHvwBZD3CtTAS8JpPw72zd3VbvhHlhMWjdFd3VBUyiGQlVNvFSZhEDGVbxUPwJgFZBrxSVsLaFT4hXUnXCwuCNSLPxFg6WlXLXsIdkKmytvPx9NUUZynVXQzmPsM61Qs8pksP6ZL9Adp3NN89XU7gDv2AfOSbmKfc1xRj5rgnOUqIb6Zu4r1O1fDmGKpaJ3RwLQ2GnaNpQzJ1sRBuXjKaScScW0x0KM7gPooDLzakew9te
+# Giây
+jwt.duration=900
+
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=
+spring.mail.password=
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+# Phút
+spring.mail.duration=5
